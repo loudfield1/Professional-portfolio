@@ -100,6 +100,7 @@ const parts = Array.from({ length: 40 }, () => ({
 }));
 
 let W = 0, H = 0, dpr = 1, active = null;
+const hint = "";
 
 function size() {
     dpr = Math.min(devicePixelRatio || 1, 2);
