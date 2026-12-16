@@ -82,7 +82,6 @@ const cv = $("#orbit");
 const ctx = cv.getContext("2d");
 const cap = $("#caption");
 const chips = $$("#chips button");
-const hint = "See what each one is for.";
 const CY = { a: "0,240,255", b: "255,43,214" };
 const SO = { a: "255,197,61", b: "109,242,160" };
 const col = (rgb, a) => `rgba(${rgb},${a})`;
